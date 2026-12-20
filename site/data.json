@@ -9503,6 +9503,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21395171925",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 12,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21402950654",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 15,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21404065982",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18103,6 +18121,16 @@
           "distance": 12204.6,
           "elevation_gain": 103.0,
           "moving_time": 4546.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21402950654",
+            "21404065982"
+          ],
+          "count": 2,
+          "distance": 17548.8,
+          "elevation_gain": 166.0,
+          "moving_time": 6462.0
         }
       },
       "TrailRun": {
@@ -18453,7 +18481,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T19:01:49.304783+00:00",
+  "generated_at": "2026-12-20T19:10:09.153845+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/1208134",
   "repo": "meseer/git-sweaty",
